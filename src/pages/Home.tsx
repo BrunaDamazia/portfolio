@@ -1,7 +1,7 @@
-import cvPt from '../../public/cv/Bruna_Damazia_Desenvolvedora_Frontend_pt.pdf';
-// import cvEn from '../../public/cv/Bruna_Damazia_Desenvolvedora_Frontend_en.pdf';
+import cvPt from '../../public/resume/Bruna_Damazia_Desenvolvedora_Frontend.pdf';
+import cvEn from '../../public/resume/Bruna_Damazia_Frontend_Developer.pdf';
 
-export default function Home({ lang }) {
+export default function Home({ lang }: { lang: 'pt' | 'en' }) {
   const content = {
     pt: {
       tag: '[ PROFILE ]',
@@ -23,9 +23,8 @@ export default function Home({ lang }) {
     },
     en: {
       tag: '[ PROFILE ]',
+      heading: 'Bruna Damazia',
       role: 'Front-End Developer & UI/UX Designer',
-      heading:
-        'Crafting complex requirements into functional, accessible, and refined interfaces.',
       bioP1:
         'Working at the intersection of interface design and software development. As a Software Analysis and Development student, my focus is on delivering digital products with technical strength and great usability.',
       bioP2:
@@ -115,7 +114,6 @@ export default function Home({ lang }) {
         </div>
 
         <div className="lg:col-span-5 border border-black bg-white p-6 shadow-[4px_4px_0px_0px_rgba(30,29,27,1)] relative">
-          {/* Marcação de cantoneira editorial */}
           <div className="absolute top-0 right-0 bg-black text-white px-2 py-0.5 font-mono text-[10px]">
             SPEC_SYS
           </div>
@@ -125,7 +123,6 @@ export default function Home({ lang }) {
           </h3>
 
           <div className="space-y-6 font-mono text-xs">
-            {/* Categoria 1: Design */}
             <div>
               <span className="text-neutral-500 block mb-2">{t.catDesign}</span>
               <div className="flex flex-wrap gap-1.5">
@@ -140,7 +137,6 @@ export default function Home({ lang }) {
               </div>
             </div>
 
-            {/* Categoria 2: Front-End */}
             <div>
               <span className="text-neutral-500 block mb-2">{t.catFront}</span>
               <div className="flex flex-wrap gap-1.5">
@@ -155,7 +151,6 @@ export default function Home({ lang }) {
               </div>
             </div>
 
-            {/* Categoria 3: Tools */}
             <div>
               <span className="text-neutral-500 block mb-2">{t.catTools}</span>
               <div className="flex flex-wrap gap-1.5">

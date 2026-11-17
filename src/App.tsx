@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Layout from './components/Layout/Layout.js';
-import Home from './pages/Home';
+import Home from './pages/Home.js';
 import Projects from './pages/Projects.js';
 import Experiences from './pages/Experiences.js';
-import Education from './pages/Education';
+import Education from './pages/Education.js';
 
 export default function App() {
   const [lang, setLang] = useState('pt');
