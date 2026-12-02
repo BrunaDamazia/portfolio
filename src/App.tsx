@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Layout from './components/Layout/Layout.js';
 import Home from './pages/Home.js';
@@ -7,8 +7,8 @@ import Experiences from './pages/Experiences.js';
 import Education from './pages/Education.js';
 
 export default function App() {
-  const [lang, setLang] = useState('pt');
-  const toggleLang = () => setLang(l => l === 'pt' ? 'en' : 'pt');
+  const [lang, setLang] = useState<'pt' | 'en'>('pt');
+  const toggleLang = () => setLang((l) => (l === 'pt' ? 'en' : 'pt'));
 
   return (
     <Router>

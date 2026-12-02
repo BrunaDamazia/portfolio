@@ -5,37 +5,37 @@ export default function Home({ lang }: { lang: 'pt' | 'en' }) {
   const content = {
     pt: {
       tag: '[ PROFILE ]',
-      role: 'Desenvolvedora Front-End & UI Designer',
+      role: 'Desenvolvedora Front-End',
       heading: 'Bruna Damazia',
       bioP1:
-        'Atuo na convergência entre o design de interfaces e o desenvolvimento de software. Como graduanda em Análise e Desenvolvimento de Sistemas, meu foco está em entregar produtos digitais com solidez técnica e excelente usabilidade.',
+        'Desenvolvo interfaces web modernas, responsivas e acessíveis com foco em arquitetura de componentes, performance e código limpo. Graduanda em Análise e Desenvolvimento de Sistemas, atuo na construção de aplicações escaláveis utilizando React.js, TypeScript e Tailwind CSS.',
       bioP2:
-        'Minha trajetória une a pesquisa e prototipagem no Figma — aplicando princípios de UI/UX, arquitetura de informação e design systems — à implementação no Front-End com React, JavaScript e TailwindCSS.',
+        'Minha base complementar em UI/UX e Design Systems no Figma facilita a tradução fiel de protótipos para o código e a colaboração direta com equipes multidisciplinares usando Git e metodologias ágeis.',
       resume: 'CURRÍCULO ↗',
       github: 'GITHUB',
       linkedin: 'LINKEDIN',
       specTitle: 'ESPECIFICAÇÕES TÉCNICAS',
-      catDesign: '01. UI/UX & DESIGN',
-      catFront: '02. FRONT-END DEV',
-      catTools: '03. FERRAMENTAS & FLUXO',
+      catFront: '01. FRONT-END DEV',
+      catTools: '02. ECOSSISTEMA & PRÁTICAS',
+      catDesign: '03. UI/UX & DESIGN',
       statusLabel: 'STATUS DA SESSÃO',
       statusVal: 'DISPONÍVEL PARA PROJETOS',
     },
     en: {
       tag: '[ PROFILE ]',
       heading: 'Bruna Damazia',
-      role: 'Front-End Developer & UI/UX Designer',
+      role: 'Front-End Developer',
       bioP1:
-        'Working at the intersection of interface design and software development. As a Software Analysis and Development student, my focus is on delivering digital products with technical strength and great usability.',
+        'I build modern, responsive, and accessible web interfaces focused on component architecture, web performance, and clean code. Currently pursuing a degree in Systems Analysis and Development, I develop scalable applications using React.js, TypeScript, and Tailwind CSS.',
       bioP2:
-        'My journey combines research and prototyping in Figma — applying UI/UX principles, information architecture, and design systems — with Front-End implementation using React, JavaScript, and TailwindCSS.',
+        'My complementary background in UI/UX and Figma Design Systems bridges the gap between design and engineering, ensuring pixel-accurate implementation and smooth collaboration in agile, cross-functional teams.',
       resume: 'RESUME ↗',
       github: 'GITHUB',
       linkedin: 'LINKEDIN',
       specTitle: 'TECHNICAL SPECIFICATIONS',
-      catDesign: '01. UI/UX & DESIGN',
-      catFront: '02. FRONT-END DEV',
-      catTools: '03. TOOLS & WORKFLOW',
+      catFront: '01. FRONT-END DEV',
+      catTools: '02. ECOSYSTEM & PRACTICES',
+      catDesign: '03. UI/UX & DESIGN',
       statusLabel: 'SESSION STATUS',
       statusVal: 'AVAILABLE FOR PROJECTS',
     },
@@ -44,21 +44,34 @@ export default function Home({ lang }: { lang: 'pt' | 'en' }) {
   const t = content[lang];
 
   const skills = {
+    frontend: [
+      'TypeScript',
+      'React.js',
+      'JavaScript (ES6+)',
+      'TailwindCSS',
+      'HTML5',
+      'CSS3',
+      'Acessibilidade (a11y)',
+      'Componentização',
+      'Design Responsivo',
+    ],
+    tools: [
+      'Git / GitHub',
+      'Pull Requests',
+      'Vite', 
+      'SQL',
+      'Scrum', 
+      'Kanban',
+      'Performance Web',
+    ],
     design: [
       'Figma',
-      'UI Design',
-      'UX Research',
-      'Prototyping',
+      'Prototipação',
       'Design Systems',
+      'Auto Layout',
+      'Tokens Visuais',
+      'Handoff',
     ],
-    frontend: [
-      'React',
-      'JavaScript',
-      'TailwindCSS',
-      'HTML5 / CSS3',
-      'Git / GitHub',
-    ],
-    tools: ['Vite', 'NPM', 'VS Code', 'PostgreSQL (Estudando)'],
   };
 
   return (
@@ -72,14 +85,14 @@ export default function Home({ lang }: { lang: 'pt' | 'en' }) {
           {t.heading}
         </h1>
         <span className="font-mono text-base uppercase tracking-wider text-neutral-600 block">
-          // {t.role}
+          {t.role}
         </span>
       </section>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-        <div className="lg:col-span-7 space-y-6">
+        <div className="lg:col-span-7">
           <div className="space-y-4 text-sm sm:text-base leading-relaxed text-neutral-800 font-sans">
-            <p className="border-l-2 border-black pl-4 py-0.5">{t.bioP1}</p>
+            <p>{t.bioP1}</p>
             <p>{t.bioP2}</p>
           </div>
 
@@ -124,20 +137,6 @@ export default function Home({ lang }: { lang: 'pt' | 'en' }) {
 
           <div className="space-y-6 font-mono text-xs">
             <div>
-              <span className="text-neutral-500 block mb-2">{t.catDesign}</span>
-              <div className="flex flex-wrap gap-1.5">
-                {skills.design.map((item) => (
-                  <span
-                    key={item}
-                    className="border border-black px-2 py-1 bg-brand-canvas text-neutral-900"
-                  >
-                    {item}
-                  </span>
-                ))}
-              </div>
-            </div>
-
-            <div>
               <span className="text-neutral-500 block mb-2">{t.catFront}</span>
               <div className="flex flex-wrap gap-1.5">
                 {skills.frontend.map((item) => (
@@ -164,11 +163,20 @@ export default function Home({ lang }: { lang: 'pt' | 'en' }) {
                 ))}
               </div>
             </div>
-          </div>
 
-          <div className="mt-8 pt-4 border-t border-black flex justify-between items-center font-mono text-[10px] text-neutral-500">
-            <span>{t.statusLabel}</span>
-            <span className="text-emerald-700 font-bold">● {t.statusVal}</span>
+            <div>
+              <span className="text-neutral-500 block mb-2">{t.catDesign}</span>
+              <div className="flex flex-wrap gap-1.5">
+                {skills.design.map((item) => (
+                  <span
+                    key={item}
+                    className="border border-black px-2 py-1 bg-brand-canvas text-neutral-900"
+                  >
+                    {item}
+                  </span>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </div>

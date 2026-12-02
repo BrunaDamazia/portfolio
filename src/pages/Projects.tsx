@@ -1,9 +1,10 @@
 import { useState } from 'react';
 import gidImg from '../assets/images/gid.jpg';
 import lirioDoValeImg from '../assets/images/lirioDoVale.png';
-import amigoSecretoImg from '../assets/images/amigoSecreto.png';
+import amelieImg from '../assets/images/amelie.png';
 import beautyClinicImg from '../assets/images/beautyClinic.png';
 import bikcraftImg from '../assets/images/bikcraft.png';
+import amigoSecretoImg from '../assets/images/amigoSecreto.png';
 
 interface Project {
   id: string;
@@ -57,19 +58,6 @@ export default function Projects({ lang }: ProjectsProps) {
 
   const projects: Project[] = [
     {
-      id: 'lirio-do-vale',
-      title: 'Lírio do Vale',
-      type: 'Estudo',
-      status: 'Em andamento',
-      desc: {
-        pt: 'Interface para monitoramento e agendamento focado em conscientização ambiental. Desenvolvimento do layout e componentes responsivos.',
-        en: 'Environmental awareness monitoring and scheduling interface. Layout and responsive component development.'
-      },
-      tags: ['React.js', 'Tailwind', 'JavaScript'],
-      img: lirioDoValeImg,
-      link: 'https://liriodovaleeventos.vercel.app/'
-    },
-    {
       id: 'gid',
       title: 'GID - Gênero, Inclusão e Diversidade',
       type: 'Profissional',
@@ -83,7 +71,7 @@ export default function Projects({ lang }: ProjectsProps) {
       link: '#'
       
     },
-    {
+       {
       id: 'beauty-clinic',
       title: 'Jessika Albuquerque Beauty Clinic',
       type: 'Profissional',
@@ -97,6 +85,32 @@ export default function Projects({ lang }: ProjectsProps) {
       link: 'https://jessikaalbuquerquebeauty.vercel.app/'
     },
     {
+      id: 'lirio-do-vale',
+      title: 'Lírio do Vale',
+      type: 'Estudo',
+      status: 'Em andamento',
+      desc: {
+        pt: 'Interface para monitoramento e agendamento focado em conscientização ambiental. Desenvolvimento do layout e componentes responsivos.',
+        en: 'Environmental awareness monitoring and scheduling interface. Layout and responsive component development.'
+      },
+      tags: ['React.js', 'Tailwind', 'JavaScript'],
+      img: lirioDoValeImg,
+      link: 'https://liriodovaleeventos.vercel.app/'
+    },
+    {
+      id: 'amelie',
+      title: 'Amélie - Café e Confeitaria',
+      type: 'Estudo',
+      status: 'Concluído',
+      desc: {
+        pt: 'Interface para monitoramento e agendamento focado em conscientização ambiental. Desenvolvimento do layout e componentes responsivos.',
+        en: 'Environmental awareness monitoring and scheduling interface. Layout and responsive component development.'
+      },
+      tags: ['React.js', 'Tailwind', 'JavaScript'],
+      img: amelieImg,
+      link: '#'
+    },
+    {
       id: 'bikcraft',
       title: 'Bikcraft',
       type: 'Estudo',
@@ -107,7 +121,7 @@ export default function Projects({ lang }: ProjectsProps) {
       },
       tags: ['HTML', 'CSS', 'JavaScript'],
       img: bikcraftImg,
-      link: 'https://brunadamazia.github.io/Bikcraft/'
+      link: '#'
     },
     {
       id: 'amigo-secreto',

@@ -9,6 +9,7 @@ interface ButtonProps {
   target?: string;
   rel?: string;
   className?: string;
+  onClick?: () => void;
 }
 
 function Button({ 
