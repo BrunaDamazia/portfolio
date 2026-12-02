@@ -11,7 +11,7 @@ interface Project {
   title: string;
   type: string;
   status: string;
-  desc: {
+  desc?: {
     pt: string;
     en: string;
   };
@@ -63,8 +63,8 @@ export default function Projects({ lang }: ProjectsProps) {
       type: 'Profissional',
       status: 'Em andamento',
       desc: {
-        pt: 'Landing page para salão de beleza com foco em agendamento e apresentação de serviços de estética.',
-        en: 'Beauty salon landing page focusing on appointment scheduling and service presentation.'
+        pt: '',
+        en: ''
       },
       tags: ['Typescript', 'Next.js', 'TailwindCSS', 'Git'],
       img: gidImg,
@@ -77,8 +77,8 @@ export default function Projects({ lang }: ProjectsProps) {
       type: 'Profissional',
       status: 'Concluído',
       desc: {
-        pt: 'Landing page para salão de beleza com foco em agendamento e apresentação de serviços de estética.',
-        en: 'Beauty salon landing page focusing on appointment scheduling and service presentation.'
+        pt: '',
+        en: ''
       },
       tags: ['Typescript', 'Next.js', 'TailwindCSS', 'Git'],
       img: beautyClinicImg,
@@ -90,8 +90,8 @@ export default function Projects({ lang }: ProjectsProps) {
       type: 'Estudo',
       status: 'Em andamento',
       desc: {
-        pt: 'Interface para monitoramento e agendamento focado em conscientização ambiental. Desenvolvimento do layout e componentes responsivos.',
-        en: 'Environmental awareness monitoring and scheduling interface. Layout and responsive component development.'
+        pt: '',
+        en: ''
       },
       tags: ['React.js', 'Tailwind', 'JavaScript'],
       img: lirioDoValeImg,
@@ -103,8 +103,8 @@ export default function Projects({ lang }: ProjectsProps) {
       type: 'Estudo',
       status: 'Concluído',
       desc: {
-        pt: 'Interface para monitoramento e agendamento focado em conscientização ambiental. Desenvolvimento do layout e componentes responsivos.',
-        en: 'Environmental awareness monitoring and scheduling interface. Layout and responsive component development.'
+        pt: '',
+        en: ''
       },
       tags: ['React.js', 'Tailwind', 'JavaScript'],
       img: amelieImg,
@@ -116,8 +116,8 @@ export default function Projects({ lang }: ProjectsProps) {
       type: 'Estudo',
       status: 'Concluído',
       desc: {
-        pt: 'E-commerce conceitual de bicicletas elétricas personalizadas de alta performance.',
-        en: 'Conceptual e-commerce for high-performance custom electric bicycles.'
+        pt: '',
+        en: ''
       },
       tags: ['HTML', 'CSS', 'JavaScript'],
       img: bikcraftImg,
@@ -129,8 +129,8 @@ export default function Projects({ lang }: ProjectsProps) {
       type: 'Estudo',
       status: 'Concluído',
       desc: {
-        pt: 'Aplicação web simples para sorteio de amigo secreto de forma aleatória e rápida.',
-        en: 'Simple web application for quick and random secret santa drawing.'
+        pt: '',
+        en: ''
       },
       tags: ['HTML', 'CSS', 'JavaScript'],
       img: amigoSecretoImg,
