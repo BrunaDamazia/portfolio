@@ -66,7 +66,7 @@ export default function Projects({ lang }: ProjectsProps) {
         pt: '',
         en: ''
       },
-      tags: ['Typescript', 'Next.js', 'TailwindCSS', 'Git'],
+      tags: ['TypeScript', 'React.js', 'TailwindCSS'],
       img: gidImg,
       link: '#'
       
@@ -80,7 +80,7 @@ export default function Projects({ lang }: ProjectsProps) {
         pt: '',
         en: ''
       },
-      tags: ['Typescript', 'Next.js', 'TailwindCSS', 'Git'],
+      tags: ['JavaScript', 'React.js', 'TailwindCSS'],
       img: beautyClinicImg,
       link: 'https://jessikaalbuquerquebeauty.vercel.app/'
     },
@@ -93,22 +93,22 @@ export default function Projects({ lang }: ProjectsProps) {
         pt: '',
         en: ''
       },
-      tags: ['React.js', 'Tailwind', 'JavaScript'],
+      tags: ['JavaScript', 'React.js', 'Tailwind'],
       img: lirioDoValeImg,
-      link: 'https://liriodovaleeventos.vercel.app/'
+      link: ''
     },
     {
       id: 'amelie',
       title: 'Amélie - Café e Confeitaria',
       type: 'Estudo',
-      status: 'Concluído',
+      status: 'Em andamento',
       desc: {
         pt: '',
         en: ''
       },
       tags: ['React.js', 'Tailwind', 'JavaScript'],
       img: amelieImg,
-      link: '#'
+      link: 'https://amelie-cafe-e-cafeteria.vercel.app/'
     },
     {
       id: 'bikcraft',
