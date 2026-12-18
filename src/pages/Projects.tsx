@@ -108,7 +108,7 @@ export default function Projects({ lang }: ProjectsProps) {
       },
       tags: ['React.js', 'Tailwind', 'JavaScript'],
       img: amelieImg,
-      link: 'https://amelie-cafe-e-cafeteria.vercel.app/'
+      link: 'https://amelie-cafe-e-confeitaria.vercel.app/'
     },
     {
       id: 'bikcraft',
